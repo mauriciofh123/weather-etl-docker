@@ -1,0 +1,8 @@
+services:
+  etl:
+    build: ./app
+    container_name: python_etl
+    env_file:
+      - .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
